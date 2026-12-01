@@ -7,7 +7,7 @@ import WebKit
 struct LucidApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            CompatibilityExplorerView()
         }
     }
 }
