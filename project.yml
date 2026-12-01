@@ -31,8 +31,8 @@ targets:
     platform: iOS
     sources:
       - Tests/LucidTests
-    resources:
-      - Data/CompatibilityCatalog.json
+      - path: Data/CompatibilityCatalog.json
+        buildPhase: resources
     dependencies:
       - target: Lucid
     settings:
