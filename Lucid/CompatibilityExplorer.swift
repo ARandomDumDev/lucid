@@ -24,6 +24,17 @@ private enum CompatibilityStatus: String, Codable {
         }
     }
 
+    private var operationUnavailableReason: String {
+        switch selectedDreamState {
+        case .lucidDream:
+            "Lucid has no supported jailbreak executor. Host-based tools require a separate Mac/Linux computer and USB/DFU access; standalone iOS jailbreak apps have no documented Lucid automation API."
+        case .halfAsleep:
+            "Lucid has no verified semi-jailbreak or customization adapter. The listed projects must be used through their own supported app and documentation."
+        case .daydream:
+            "Daydream is unavailable: Lucid has no authorized MobileGestalt write interface. A sandbox escape does not prove write access, supported features, or successful verification."
+        }
+    }
+
     var tint: Color {
         switch self {
         case .supported: .green
@@ -201,6 +212,16 @@ private struct ResearchProject: Codable, Identifiable {
     let limitations: [String]
     let verificationDate: String
     let sourceURL: URL?
+    let documentedCompatibility: [String]
+    let requiredHostEnvironment: String
+    let requiredDependencies: [String]
+    let documentedInterfaces: [String]
+    let integrationAvailability: String
+    let verificationMethods: [String]
+    let restartAvailability: String
+    let documentedRebootInterface: String
+    let operationAvailability: String
+    let upstreamRelationship: String
 
     var officialURL: URL? { repositoryURL ?? projectURL }
 
@@ -279,8 +300,8 @@ struct CompatibilityExplorerView: View {
     @State private var selectedChipFilter = ""
     @State private var selectedDreamFilter = ""
     @State private var selectedOpenSourceFilter = "all"
+    @State private var deviceInventory = DeviceInventoryReader().read()
     @State private var simulation: DreamSimulation?
-    @State private var simulationTask: Task<Void, Never>?
 
     @AppStorage("lucid.compat.rootExpanded") private var rootExpanded = true
     @AppStorage("lucid.compat.expandedMajors") private var expandedMajorsStorage = ""
@@ -404,15 +425,12 @@ struct CompatibilityExplorerView: View {
         }
     }
 
-    private var configurationFingerprint: String {
-        [
-            selectedFirmwareID,
-            selectedBuildNumber,
-            selectedProjectID,
-            deviceModel,
-            selectedChip,
-            selectedDreamState.rawValue
-        ].joined(separator: "|")
+    private let hasExecutableUpstreamAdapter = false
+
+    private var operationCanRunInLucid: Bool {
+        hasExecutableUpstreamAdapter
+            && compatibilityStatus == .supported
+            && selectedResearchProject?.operationAvailability == "integrated"
     }
 
     var body: some View {
@@ -432,6 +450,7 @@ struct CompatibilityExplorerView: View {
                     researchNotice
 
                     if let catalog {
+                        deviceInventoryCard
                         filterControls(catalog)
                         firmwareSection(catalog)
                         hardwareSection(catalog)
@@ -468,19 +487,10 @@ struct CompatibilityExplorerView: View {
             loadCatalog()
             restoreSimulation()
         }
-        .onChange(of: configurationFingerprint) { _, _ in
-            invalidateRunningSimulationIfNeeded()
-        }
         .onChange(of: selectedFirmwareID) { _, firmwareID in
             let builds = catalog?.firmwares.first { $0.id == firmwareID }?.buildNumbers ?? []
-            selectedBuildNumber = builds.count == 1 ? builds[0] : ""
-        }
-        .onDisappear {
-            if simulation?.status == .running {
-                simulationTask?.cancel()
-                simulation?.status = .cancelled
-                simulation?.message = "Simulation cancelled because Lucid left the explorer."
-                persistSimulation()
+            if !builds.contains(selectedBuildNumber) {
+                selectedBuildNumber = builds.count == 1 ? builds[0] : ""
             }
         }
     }
@@ -502,12 +512,12 @@ struct CompatibilityExplorerView: View {
                     .foregroundStyle(ExplorerPalette.muted)
             }
 
-            Text("Dream in verified states.")
+            Text("Research before you dream.")
                 .font(.system(size: 36, weight: .medium, design: .rounded))
                 .tracking(-1.5)
                 .foregroundStyle(ExplorerPalette.mist)
 
-            Text("Firmware history, project research, and an in-app-only compatibility simulation.")
+            Text("Firmware releases, upstream project research, and live read-only device details.")
                 .font(.system(size: 14))
                 .foregroundStyle(ExplorerPalette.muted)
         }
@@ -515,7 +525,7 @@ struct CompatibilityExplorerView: View {
 
     private var researchNotice: some View {
         Label(
-            "Research and virtual simulation only. Lucid does not execute exploits or modify this device.",
+            "Read-only research. Lucid does not execute exploits or modify this device; all project operations remain unavailable.",
             systemImage: "info.circle.fill"
         )
         .font(.system(size: 12))
@@ -524,6 +534,105 @@ struct CompatibilityExplorerView: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(ExplorerPalette.blue.opacity(0.12), in: RoundedRectangle(cornerRadius: 16))
         .overlay(RoundedRectangle(cornerRadius: 16).stroke(ExplorerPalette.blue.opacity(0.22), lineWidth: 1))
+    }
+
+    private var deviceInventoryCard: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            HStack {
+                Label("Live device inventory", systemImage: "iphone.gen3")
+                    .font(.system(size: 14, weight: .semibold))
+                    .foregroundStyle(ExplorerPalette.mist)
+                Spacer()
+                Text(deviceInventory.targetKind.title)
+                    .font(.system(size: 9, weight: .medium))
+                    .foregroundStyle(ExplorerPalette.blue)
+            }
+
+            inventoryRow("Hardware identifier", deviceInventory.hardwareIdentifier)
+            inventoryRow("iOS version", deviceInventory.operatingSystemVersion)
+            inventoryRow("Exact build", deviceInventory.buildNumber)
+            inventoryRow("Chip family", deviceInventory.chipFamily)
+            inventoryRow("Jailbreak environment", deviceInventory.jailbreakEnvironment)
+            inventoryRow("External USB device", deviceInventory.externalDeviceConnection)
+
+            HStack(spacing: 10) {
+                Button("Refresh local info") {
+                    deviceInventory = DeviceInventoryReader().read()
+                }
+                .buttonStyle(.plain)
+                .font(.system(size: 10, weight: .semibold))
+                .foregroundStyle(ExplorerPalette.blue)
+
+                Button("Use local firmware") {
+                    applyDetectedFirmware()
+                }
+                .buttonStyle(.plain)
+                .font(.system(size: 10, weight: .semibold))
+                .foregroundStyle(ExplorerPalette.blue)
+                .disabled(!canApplyDetectedFirmware)
+                .opacity(canApplyDetectedFirmware ? 1 : 0.45)
+            }
+
+            Text("This reports the device running Lucid. It does not discover a separate phone connected to a computer or inspect the installed jailbreak state.")
+                .font(.system(size: 10))
+                .foregroundStyle(ExplorerPalette.muted)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .padding(16)
+        .background(ExplorerPalette.surface, in: RoundedRectangle(cornerRadius: 20))
+        .overlay(RoundedRectangle(cornerRadius: 20).stroke(ExplorerPalette.border, lineWidth: 1))
+    }
+
+    private var canApplyDetectedFirmware: Bool {
+        guard case let .observed(version) = deviceInventory.operatingSystemVersion,
+              case let .observed(build) = deviceInventory.buildNumber,
+              let firmware = catalog?.firmwares.first(where: { $0.version == version }) else {
+            return false
+        }
+        return firmware.buildNumbers.contains(build)
+    }
+
+    private func inventoryRow(_ title: String, _ observation: DeviceObservation) -> some View {
+        HStack(alignment: .top, spacing: 12) {
+            Text(title)
+                .font(.system(size: 10, weight: .medium))
+                .foregroundStyle(ExplorerPalette.muted)
+            Spacer(minLength: 8)
+            Text(observationText(observation))
+                .font(.system(size: 10, design: .monospaced))
+                .foregroundStyle(observationColor(observation))
+                .multilineTextAlignment(.trailing)
+                .textSelection(.enabled)
+        }
+    }
+
+    private func observationText(_ observation: DeviceObservation) -> String {
+        switch observation {
+        case let .observed(value): value
+        case let .unavailable(reason): reason
+        }
+    }
+
+    private func observationColor(_ observation: DeviceObservation) -> Color {
+        switch observation {
+        case .observed: ExplorerPalette.mist
+        case .unavailable: ExplorerPalette.muted
+        }
+    }
+
+    private func applyDetectedFirmware() {
+        guard case let .observed(version) = deviceInventory.operatingSystemVersion,
+              case let .observed(build) = deviceInventory.buildNumber,
+              let firmware = catalog?.firmwares.first(where: {
+                  $0.version == version && $0.buildNumbers.contains(build)
+              }) else {
+            return
+        }
+        selectedFirmwareID = firmware.id
+        selectedBuildNumber = build
+        if case let .observed(identifier) = deviceInventory.hardwareIdentifier {
+            deviceModel = identifier
+        }
     }
 
     private func filterControls(_ catalog: CompatibilityCatalog) -> some View {
@@ -790,7 +899,7 @@ struct CompatibilityExplorerView: View {
                     .font(.system(size: 9, weight: .semibold, design: .monospaced))
                     .tracking(0.7)
                     .foregroundStyle(ExplorerPalette.muted)
-                TextField("Enter exact device model", text: $deviceModel)
+                TextField("Enter exact model or hardware identifier", text: $deviceModel)
                     .font(.system(size: 13))
                     .foregroundStyle(ExplorerPalette.mist)
                     .textInputAutocapitalization(.words)
@@ -831,7 +940,7 @@ struct CompatibilityExplorerView: View {
                 }
             }
 
-            Text("Chip-family names are selectable filters, not a device-to-chip lookup. Verify the chip from the device itself before relying on research data.")
+            Text("Lucid does not infer a chip from a product name. iOS does not expose a public chip-family API to ordinary apps; unknown hardware stays unverified.")
                 .font(.system(size: 10))
                 .foregroundStyle(ExplorerPalette.muted)
                 .fixedSize(horizontal: false, vertical: true)
@@ -965,14 +1074,12 @@ struct CompatibilityExplorerView: View {
             .padding(12)
             .background(Color.black.opacity(0.16), in: RoundedRectangle(cornerRadius: 12))
 
-            Button {
-                startSimulation()
-            } label: {
+            Button(action: {}) {
                 HStack(spacing: 10) {
                     Image(systemName: "moon.stars.fill")
                     Text("Dream")
                     Spacer()
-                    Text(compatibilityStatus == .supported ? "Start simulation" : "Verification required")
+                    Text(operationCanRunInLucid ? "Run upstream operation" : "Operation unavailable")
                         .font(.system(size: 10, weight: .medium))
                 }
                 .font(.system(size: 15, weight: .semibold))
@@ -980,12 +1087,12 @@ struct CompatibilityExplorerView: View {
                 .padding(.horizontal, 17)
                 .frame(height: 54)
                 .frame(maxWidth: .infinity)
-                .background(compatibilityStatus == .supported ? ExplorerPalette.mist : ExplorerPalette.muted.opacity(0.35),
+                .background(operationCanRunInLucid ? ExplorerPalette.mist : ExplorerPalette.muted.opacity(0.35),
                             in: RoundedRectangle(cornerRadius: 16))
             }
             .buttonStyle(.plain)
-            .disabled(compatibilityStatus != .supported || simulation?.status == .running)
-            .opacity(compatibilityStatus == .supported ? 1 : 0.6)
+            .disabled(!operationCanRunInLucid || simulation?.status == .running)
+            .opacity(operationCanRunInLucid ? 1 : 0.6)
 
             if compatibilityStatus == .unverified {
                 Text("Unverified compatibility")
@@ -996,6 +1103,11 @@ struct CompatibilityExplorerView: View {
                     .font(.system(size: 11, weight: .medium))
                     .foregroundStyle(ExplorerPalette.muted)
             }
+
+            Text(operationUnavailableReason)
+                .font(.system(size: 11))
+                .foregroundStyle(ExplorerPalette.muted)
+                .fixedSize(horizontal: false, vertical: true)
 
             simulationCard
         }
@@ -1009,7 +1121,7 @@ struct CompatibilityExplorerView: View {
         if let simulation {
             VStack(alignment: .leading, spacing: 11) {
                 HStack {
-                    Label("Saved simulation", systemImage: "waveform.path")
+                    Label("Previous virtual preview", systemImage: "waveform.path")
                         .font(.system(size: 12, weight: .semibold))
                         .foregroundStyle(ExplorerPalette.mist)
                     Spacer()
@@ -1018,6 +1130,10 @@ struct CompatibilityExplorerView: View {
                         .foregroundStyle(simulation.status == .complete ? .green : ExplorerPalette.blue)
                 }
                 Text("\(simulation.dreamState.title) · \(simulation.projectName) · iOS \(simulation.firmwareVersion) (\(simulation.buildNumber))")
+                    .font(.system(size: 10))
+                    .foregroundStyle(ExplorerPalette.muted)
+                    .fixedSize(horizontal: false, vertical: true)
+                Text("Historical in-app preview only. This record does not indicate a device operation or jailbreak.")
                     .font(.system(size: 10))
                     .foregroundStyle(ExplorerPalette.muted)
                     .fixedSize(horizontal: false, vertical: true)
@@ -1040,18 +1156,8 @@ struct CompatibilityExplorerView: View {
                         .foregroundStyle(simulation.status == .failed ? .red : ExplorerPalette.muted)
                 }
 
-                HStack(spacing: 10) {
-                    if simulation.status == .running {
-                        Button("Cancel") { cancelSimulation() }
-                    }
-                    Button(simulation.status == .running ? "Restart" : "Clear saved state") {
-                        if simulation.status == .running {
-                            restartSimulation()
-                            startSimulation()
-                        } else {
-                            restartSimulation()
-                        }
-                    }
+                Button("Clear preview record") {
+                    clearSimulationRecord()
                 }
                 .font(.system(size: 10, weight: .semibold))
                 .foregroundStyle(ExplorerPalette.blue)
@@ -1257,7 +1363,7 @@ struct CompatibilityExplorerView: View {
             simulation = try JSONDecoder().decode(DreamSimulation.self, from: Data(savedSimulation.utf8))
             if simulation?.status == .running {
                 simulation?.status = .cancelled
-                simulation?.message = "The previous app session ended before this simulation completed."
+                simulation?.message = "This is a historical virtual preview; no real operation ran."
                 persistSimulation()
             }
         } catch {
@@ -1280,86 +1386,8 @@ struct CompatibilityExplorerView: View {
         }
     }
 
-    private func startSimulation() {
-        guard compatibilityStatus == .supported,
-              let project = selectedResearchProject,
-              let firmware = selectedFirmware else { return }
-
-        simulationTask?.cancel()
-        simulation = DreamSimulation(
-            status: .running,
-            dreamState: selectedDreamState,
-            projectName: project.name,
-            firmwareVersion: firmware.version,
-            buildNumber: selectedBuildNumber,
-            deviceModel: deviceModel,
-            chipFamily: selectedChip,
-            stageIndex: -1,
-            message: nil
-        )
-        persistSimulation()
-        guard persistenceError == nil else {
-            simulation?.status = .failed
-            simulation?.message = "Could not persist the simulation state."
-            return
-        }
-
-        simulationTask = Task { @MainActor in
-            do {
-                for index in selectedDreamState.stages.indices {
-                    try await Task.sleep(nanoseconds: 650_000_000)
-                    guard !Task.isCancelled else { return }
-                    guard compatibilityStatus == .supported else {
-                        simulation?.status = .failed
-                        simulation?.message = "Compatibility changed during simulation."
-                        persistSimulation()
-                        return
-                    }
-                    simulation?.stageIndex = index
-                    if index == selectedDreamState.stages.count - 1 {
-                        simulation?.status = .complete
-                    }
-                    persistSimulation()
-                    if persistenceError != nil {
-                        simulation?.status = .failed
-                        simulation?.message = "Simulation state could not be saved."
-                        return
-                    }
-                }
-            } catch is CancellationError {
-                if simulation?.status == .running {
-                    simulation?.status = .cancelled
-                    simulation?.message = "Simulation cancelled."
-                    persistSimulation()
-                }
-            } catch {
-                simulation?.status = .failed
-                simulation?.message = error.localizedDescription
-                persistSimulation()
-            }
-        }
-    }
-
-    private func cancelSimulation() {
-        guard simulation?.status == .running else { return }
-        simulationTask?.cancel()
-        simulation?.status = .cancelled
-        simulation?.message = "Simulation cancelled."
-        persistSimulation()
-    }
-
-    private func restartSimulation() {
-        simulationTask?.cancel()
-        simulationTask = nil
+    private func clearSimulationRecord() {
         simulation = nil
-        persistSimulation()
-    }
-
-    private func invalidateRunningSimulationIfNeeded() {
-        guard simulation?.status == .running, compatibilityStatus != .supported else { return }
-        simulationTask?.cancel()
-        simulation?.status = .failed
-        simulation?.message = "The selected configuration changed; the simulation was stopped."
         persistSimulation()
     }
 
@@ -1417,23 +1445,37 @@ private struct ProjectDetailSheet: View {
                         detailRow("Supported devices", project.supportedDevices.isEmpty ? "Unverified" : project.supportedDevices.joined(separator: ", "))
                         detailRow("Dream States", project.dreamStates.isEmpty ? "Unverified" : project.dreamStates.map(\.title).joined(separator: ", "))
                         detailRow("Root environment", project.rootEnvironment.capitalized)
-                        detailRow("Maintenance status", project.maintenanceStatus.capitalized)
+                        detailRow("Maintenance status", maintenanceStatusTitle(project.maintenanceStatus))
+                        detailRow("Upstream relationship", project.upstreamRelationship)
                         detailRow("Last verified", project.verificationDate)
+                        detailRow("Lucid integration", integrationAvailabilityTitle(project.operationAvailability))
+                        detailRow("Required host", project.requiredHostEnvironment)
+                        detailRow("Restart support", project.restartAvailability == "hostOnlyNotInvoked"
+                                  ? "Host command documented; not invoked by Lucid"
+                                  : "Unavailable in Lucid")
 
-                        VStack(alignment: .leading, spacing: 7) {
-                            Text("Known limitations")
-                                .font(.system(size: 12, weight: .semibold))
-                                .foregroundStyle(ExplorerPalette.mist)
-                            ForEach(project.limitations, id: \.self) { limitation in
-                                Text("• \(limitation)")
-                                    .font(.system(size: 11))
-                                    .foregroundStyle(ExplorerPalette.muted)
-                                    .fixedSize(horizontal: false, vertical: true)
-                            }
+                        if !project.documentedCompatibility.isEmpty {
+                            detailList("Upstream compatibility statements", project.documentedCompatibility)
                         }
-                        .padding(13)
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                        .background(ExplorerPalette.surface, in: RoundedRectangle(cornerRadius: 14))
+                        if !project.supportedFunctionality.isEmpty {
+                            detailList("Upstream functionality", project.supportedFunctionality)
+                        }
+                        if !project.requiredDependencies.isEmpty {
+                            detailList("Dependencies", project.requiredDependencies)
+                        }
+                        detailList("Documented interfaces", project.documentedInterfaces)
+                        detailList("Verification methods", project.verificationMethods)
+                        detailList("Documented reboot interface", [project.documentedRebootInterface])
+
+                        Text("No jailbreak, customization, MobileGestalt write, respring, reboot, or external-host operation is executed by Lucid. Use the upstream project's own documentation and application.")
+                            .font(.system(size: 11, weight: .medium))
+                            .foregroundStyle(.orange)
+                            .fixedSize(horizontal: false, vertical: true)
+                            .padding(13)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .background(Color.orange.opacity(0.08), in: RoundedRectangle(cornerRadius: 14))
+
+                        detailList("Known limitations", project.limitations)
 
                         if let url = project.officialURL {
                             Link(destination: url) {
@@ -1453,6 +1495,11 @@ private struct ProjectDetailSheet: View {
 
                         if let releaseURL = project.releaseURL {
                             Link("Release page", destination: releaseURL)
+                                .font(.system(size: 12, weight: .medium))
+                                .foregroundStyle(ExplorerPalette.blue)
+                        }
+                        if let sourceURL = project.sourceURL {
+                            Link("Upstream documentation", destination: sourceURL)
                                 .font(.system(size: 12, weight: .medium))
                                 .foregroundStyle(ExplorerPalette.blue)
                         }
@@ -1485,5 +1532,41 @@ private struct ProjectDetailSheet: View {
         }
         .padding(12)
         .background(ExplorerPalette.surface, in: RoundedRectangle(cornerRadius: 12))
+    }
+
+    private func detailList(_ title: String, _ values: [String]) -> some View {
+        VStack(alignment: .leading, spacing: 7) {
+            Text(title)
+                .font(.system(size: 12, weight: .semibold))
+                .foregroundStyle(ExplorerPalette.mist)
+            ForEach(values, id: \.self) { value in
+                Text("• \(value)")
+                    .font(.system(size: 11))
+                    .foregroundStyle(ExplorerPalette.muted)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
+        .padding(13)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(ExplorerPalette.surface, in: RoundedRectangle(cornerRadius: 14))
+    }
+
+    private func integrationAvailabilityTitle(_ value: String) -> String {
+        switch value {
+        case "hostOnly": "Unavailable in Lucid · requires host computer"
+        case "standaloneApp": "Unavailable in Lucid · separate iOS app"
+        case "researchOnly": "Unavailable in Lucid · research proof of concept"
+        case "integrated": "Integrated"
+        default: "Unavailable · no verified integration"
+        }
+    }
+
+    private func maintenanceStatusTitle(_ value: String) -> String {
+        switch value {
+        case "maintained": "Maintained (verified)"
+        case "archived": "Archived"
+        case "notAssessed": "Not assessed"
+        default: "Unverified"
+        }
     }
 }

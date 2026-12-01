@@ -58,7 +58,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -67,10 +67,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     },
     {
       "id": "pangu7",
@@ -81,7 +96,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -90,10 +105,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     },
     {
       "id": "pangu8",
@@ -104,7 +134,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -113,10 +143,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     },
     {
       "id": "taig",
@@ -127,7 +172,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -136,10 +181,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     },
     {
       "id": "ppjailbreak",
@@ -150,7 +210,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -159,10 +219,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     },
     {
       "id": "pangu9",
@@ -173,7 +248,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -182,10 +257,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     },
     {
       "id": "phoenix",
@@ -196,7 +286,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -205,10 +295,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     },
     {
       "id": "yalu",
@@ -219,7 +324,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -228,10 +333,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     },
     {
       "id": "yalu102",
@@ -242,7 +362,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -251,10 +371,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     },
     {
       "id": "meridian",
@@ -265,7 +400,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -274,10 +409,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     },
     {
       "id": "g0blin",
@@ -288,7 +438,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -297,10 +447,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     },
     {
       "id": "h3lix",
@@ -311,7 +476,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -320,10 +485,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     },
     {
       "id": "electra",
@@ -334,7 +514,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -343,10 +523,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     },
     {
       "id": "unc0ver",
@@ -357,7 +552,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -366,10 +561,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     },
     {
       "id": "liberios",
@@ -380,7 +590,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -389,10 +599,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     },
     {
       "id": "chimera",
@@ -403,7 +628,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -412,10 +637,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     },
     {
       "id": "checkra1n",
@@ -427,19 +667,47 @@
       "releaseURL": "https://checkra.in/releases/0.12.4-beta",
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
-      "chipFamilies": [],
-      "supportedDevices": [],
+      "chipFamilies": [
+        "A7",
+        "A8",
+        "A9",
+        "A10",
+        "A11"
+      ],
+      "supportedDevices": [
+        "iPhone 5s through iPhone X, per official site."
+      ],
       "dreamStates": [],
       "rootEnvironment": "unverified",
-      "supportedFunctionality": [],
+      "supportedFunctionality": [
+        "Host-based jailbreak tool; exact source-availability and complete build matrix are not verified here."
+      ],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "Host computer and USB/DFU required. Do not describe the complete tool as fully open source; source availability is not verified here."
       ],
       "verificationDate": "2026-12-01",
-      "sourceURL": "https://checkra.in/"
+      "sourceURL": "https://checkra.in/",
+      "documentedCompatibility": [
+        "Official project site states iPhone 5s through iPhone X, iOS 12.0 and up, with preliminary iOS 14 support. Exact build/device matrix is not specified on the landing page."
+      ],
+      "requiredHostEnvironment": "Supported Mac or Linux computer, USB-connected target and DFU interaction.",
+      "requiredDependencies": [
+        "Official checkra1n release for the host operating system."
+      ],
+      "documentedInterfaces": [
+        "Standalone host application/CLI distribution. The official landing page provides downloads; Lucid does not invoke it."
+      ],
+      "integrationAvailability": "hostOnly",
+      "verificationMethods": [
+        "Use official project site and release notes; no in-app device status API documented."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "hostOnly",
+      "upstreamRelationship": "Official project website; repository not verified"
     },
     {
       "id": "odyssey",
@@ -450,19 +718,47 @@
       "releaseURL": "https://github.com/Odyssey-Team/Odyssey/releases",
       "license": "BSD-3-Clause",
       "openSourceStatus": "openSource",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
-      "chipFamilies": [],
-      "supportedDevices": [],
+      "chipFamilies": [
+        "A9",
+        "A10",
+        "A11",
+        "A12",
+        "A13"
+      ],
+      "supportedDevices": [
+        "Devices using A9–A13 chips, per upstream README."
+      ],
       "dreamStates": [],
       "rootEnvironment": "unverified",
-      "supportedFunctionality": [],
+      "supportedFunctionality": [
+        "Semi-untethered jailbreak; upstream README states libhooker injection and included Procursus bootstrap. No Lucid operation is available."
+      ],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "Semi-untethered jailbreak. Exact model/build rows and current maintenance status have not been independently established in this catalog."
       ],
       "verificationDate": "2026-12-01",
-      "sourceURL": "https://github.com/Odyssey-Team/Odyssey"
+      "sourceURL": "https://github.com/Odyssey-Team/Odyssey/blob/main/README.md",
+      "documentedCompatibility": [
+        "iOS 13.0–13.7 on A9–A13 devices; README does not provide exact build IDs."
+      ],
+      "requiredHostEnvironment": "Standalone iOS app installed/signed for the target device.",
+      "requiredDependencies": [
+        "libhooker injection library; Procursus bootstrap included; exploit/dependency components are maintained upstream."
+      ],
+      "documentedInterfaces": [
+        "Standalone iOS application and Xcode project; no public embedding SDK documented."
+      ],
+      "integrationAvailability": "standaloneApp",
+      "verificationMethods": [
+        "Consult upstream README and the app’s own compatibility checks."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "standaloneApp",
+      "upstreamRelationship": "Fork of coolstar/Chimera13, per GitHub repository metadata"
     },
     {
       "id": "taurine",
@@ -473,19 +769,49 @@
       "releaseURL": "https://github.com/Odyssey-Team/Taurine/releases",
       "license": "BSD-4-Clause",
       "openSourceStatus": "openSource",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
-      "chipFamilies": [],
-      "supportedDevices": [],
+      "chipFamilies": [
+        "A8",
+        "A9",
+        "A10",
+        "A11",
+        "A12",
+        "A13",
+        "A14"
+      ],
+      "supportedDevices": [
+        "All devices with A8–A14 chips, per upstream README."
+      ],
       "dreamStates": [],
       "rootEnvironment": "unverified",
-      "supportedFunctionality": [],
+      "supportedFunctionality": [
+        "Semi-untethered jailbreak as described in upstream README; no Lucid operation is available."
+      ],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "Semi-untethered jailbreak. Exact model/build rows and current maintenance status have not been independently established in this catalog."
       ],
       "verificationDate": "2026-12-01",
-      "sourceURL": "https://github.com/Odyssey-Team/Taurine"
+      "sourceURL": "https://github.com/Odyssey-Team/Taurine/blob/main/README.md",
+      "documentedCompatibility": [
+        "iOS 14.0–14.3 on A8–A14 devices; README gives version range but not exact build IDs."
+      ],
+      "requiredHostEnvironment": "Standalone iOS app installed/signed for the target device.",
+      "requiredDependencies": [
+        "Upstream Taurine application and bundled components."
+      ],
+      "documentedInterfaces": [
+        "Standalone iOS application; no public embedding SDK or automation interface documented."
+      ],
+      "integrationAvailability": "standaloneApp",
+      "verificationMethods": [
+        "Consult upstream README and the app’s own compatibility checks."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "standaloneApp",
+      "upstreamRelationship": "Upstream project"
     },
     {
       "id": "odysseyra1n",
@@ -496,7 +822,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -505,10 +831,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     },
     {
       "id": "palera1n",
@@ -519,19 +860,47 @@
       "releaseURL": "https://github.com/palera1n/palera1n/releases",
       "license": "MIT",
       "openSourceStatus": "openSource",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
-      "chipFamilies": [],
-      "supportedDevices": [],
+      "chipFamilies": [
+        "A8",
+        "A9",
+        "A10",
+        "A11",
+        "T2"
+      ],
+      "supportedDevices": [
+        "README device table: iPhone 6s/6s Plus, iPhone SE (2016), iPhone 7/7 Plus, iPhone 8/8 Plus, iPhone X; iPad mini 4, iPad 5th–7th generation, iPad Pro 9.7-inch, 10.5-inch, 12.9-inch 1st/2nd generation, iPad Air 2; iPod touch 7th generation; Apple TV HD and Apple TV 4K 1st generation; T2 Macs listed upstream."
+      ],
       "dreamStates": [],
       "rootEnvironment": "unverified",
-      "supportedFunctionality": [],
+      "supportedFunctionality": [
+        "Host CLI jailbreak; upstream documents connected-device information, recovery helpers, safe mode, and a reboot command. None are invoked by Lucid."
+      ],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "Requires Linux/macOS host and USB/DFU access. A11 devices require passcode disabled while jailbroken; iOS 16 may require reset first. Lucid has no host bridge or approved privileged execution channel."
       ],
       "verificationDate": "2026-12-01",
-      "sourceURL": "https://github.com/palera1n/palera1n"
+      "sourceURL": "https://github.com/palera1n/palera1n/blob/main/README.md",
+      "documentedCompatibility": [
+        "A8–A11 and T2 devices; iOS/iPadOS/tvOS 15.0+, bridgeOS 5.0+. README lists iPhone 6s through iPhone X and specific legacy iPads/iPods/Apple TVs; exact firmware build matrix not published in the README."
+      ],
+      "requiredHostEnvironment": "A Linux or macOS computer; USB-connected target and DFU interaction. Not runnable inside an ordinary iOS app.",
+      "requiredDependencies": [
+        "Upstream palera1n CLI and its distributed components; compatible USB host and cable."
+      ],
+      "documentedInterfaces": [
+        "Standalone command-line tool. README documents --device-info, --reboot-device, --force-revert and other CLI flags. Lucid does not invoke these commands."
+      ],
+      "integrationAvailability": "hostOnly",
+      "verificationMethods": [
+        "Consult official README and linked installation guide; upstream documents a connected-device information command."
+      ],
+      "restartAvailability": "hostOnlyNotInvoked",
+      "documentedRebootInterface": "README documents the palera1n --reboot-device host CLI flag; requires a connected target and external Linux/macOS host. Not invoked by Lucid.",
+      "operationAvailability": "hostOnly",
+      "upstreamRelationship": "Upstream project"
     },
     {
       "id": "dopamine",
@@ -542,19 +911,44 @@
       "releaseURL": "https://github.com/opa334/Dopamine/releases",
       "license": "MIT",
       "openSourceStatus": "openSource",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
-      "chipFamilies": [],
-      "supportedDevices": [],
+      "chipFamilies": [
+        "A12",
+        "A13"
+      ],
+      "supportedDevices": [
+        "Exact model list not enumerated in README; architecture/chip statements only."
+      ],
       "dreamStates": [],
-      "rootEnvironment": "unverified",
-      "supportedFunctionality": [],
+      "rootEnvironment": "rootless",
+      "supportedFunctionality": [
+        "Rootless semi-untethered jailbreak as described in upstream README; no Lucid operation is available."
+      ],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "Rootless semi-untethered environment; not unrestricted rootful access. Exact build and model support must be verified upstream."
       ],
       "verificationDate": "2026-12-01",
-      "sourceURL": "https://github.com/opa334/Dopamine"
+      "sourceURL": "https://github.com/opa334/Dopamine/blob/main/README.md",
+      "documentedCompatibility": [
+        "README describes a rootless semi-untethered jailbreak: iOS 15.0–17.3.1 (arm64e), iOS 15.0–18.7.1 (arm64e and arm64 as stated), and iOS 26.0–26.0.1 on A12/A13. README does not enumerate exact build IDs or exact device models."
+      ],
+      "requiredHostEnvironment": "Installed and signed as a standalone iOS app on the target device; distribution/signing requirements apply.",
+      "requiredDependencies": [
+        "Upstream Dopamine app and its bundled components; no public Lucid SDK documented."
+      ],
+      "documentedInterfaces": [
+        "Standalone iOS application; no public embedding SDK or automation interface documented."
+      ],
+      "integrationAvailability": "standaloneApp",
+      "verificationMethods": [
+        "Use upstream compatibility documentation and its own on-device status; Lucid cannot verify installation or jailbreak state."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "standaloneApp",
+      "upstreamRelationship": "Upstream project"
     },
     {
       "id": "xinaa15",
@@ -565,7 +959,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -574,10 +968,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     },
     {
       "id": "fugu15",
@@ -588,7 +997,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -597,10 +1006,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     },
     {
       "id": "nathanlr",
@@ -611,7 +1035,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -620,10 +1044,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     },
     {
       "id": "worse_query",
@@ -634,19 +1073,41 @@
       "releaseURL": "https://github.com/forcequitOS/worse_query/releases",
       "license": "GPL-3.0",
       "openSourceStatus": "openSource",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
-      "supportedDevices": [],
+      "supportedDevices": [
+        "Exact device models not listed in README."
+      ],
       "dreamStates": [],
       "rootEnvironment": "unverified",
-      "supportedFunctionality": [],
+      "supportedFunctionality": [
+        "Sandbox escape proof-of-concept only. Not a complete jailbreak and not invoked by Lucid."
+      ],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "Not a jailbreak; README says it is not relevant to a jailbreak. Arbitrary access claims do not establish MobileGestalt write authorization or safe customization."
       ],
       "verificationDate": "2026-12-01",
-      "sourceURL": "https://github.com/forcequitOS/worse_query"
+      "sourceURL": "https://github.com/forcequitOS/worse_query/blob/main/README.md",
+      "documentedCompatibility": [
+        "Sandbox escape proof-of-concept README states iOS 26.0–26.7.2 and iOS 27.2. Exact build/device matrix is not enumerated."
+      ],
+      "requiredHostEnvironment": "An iOS app with an App Group container authorized by its signing entitlements; this does not itself grant MobileGestalt write capability.",
+      "requiredDependencies": [
+        "Upstream worse_query source and correctly provisioned App Group entitlement."
+      ],
+      "documentedInterfaces": [
+        "Proof-of-concept Xcode project; README describes App Group setup. It states the project is not useful by itself and is not a jailbreak. Lucid does not invoke its sandbox escape."
+      ],
+      "integrationAvailability": "researchOnly",
+      "verificationMethods": [
+        "Upstream README explicitly distinguishes the sandbox escape from a jailbreak; version statement only."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "researchOnly",
+      "upstreamRelationship": "Successor to forcequitOS/bad_query, per upstream README"
     },
     {
       "id": "bad_query",
@@ -657,19 +1118,41 @@
       "releaseURL": "https://github.com/forcequitOS/bad_query/releases",
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
-      "supportedDevices": [],
+      "supportedDevices": [
+        "Exact device models not listed in README."
+      ],
       "dreamStates": [],
       "rootEnvironment": "unverified",
-      "supportedFunctionality": [],
+      "supportedFunctionality": [
+        "Sandbox escape proof-of-concept only. Not a complete jailbreak and not invoked by Lucid."
+      ],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "Sandbox escape only, not a jailbreak. README describes it as not meaningfully usable; no MobileGestalt write capability is established."
       ],
       "verificationDate": "2026-12-01",
-      "sourceURL": "https://github.com/forcequitOS/bad_query"
+      "sourceURL": "https://github.com/forcequitOS/bad_query/blob/main/README.md",
+      "documentedCompatibility": [
+        "Sandbox escape proof-of-concept README states iOS 26.0–26.6.1 and iOS 27.0 developer beta 4. README mentions possible iOS 18 support as untested; that is not treated as compatibility."
+      ],
+      "requiredHostEnvironment": "An iOS app; some App Group access depends on signing and provisioning. Not an ordinary external host API.",
+      "requiredDependencies": [
+        "Upstream bad_query source; app signing entitlements may constrain App Group access."
+      ],
+      "documentedInterfaces": [
+        "Proof-of-concept Xcode project; no supported consumer SDK or complete customization API documented. Lucid does not invoke it."
+      ],
+      "integrationAvailability": "researchOnly",
+      "verificationMethods": [
+        "Upstream README states the listed releases and labels the project a PoC; the iOS 18 statement is explicitly untested."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "researchOnly",
+      "upstreamRelationship": "Superseded by forcequitOS/worse_query, per upstream README"
     },
     {
       "id": "erosion",
@@ -680,19 +1163,41 @@
       "releaseURL": "https://github.com/jailbreakdotparty/Erosion/releases",
       "license": "GPL-3.0",
       "openSourceStatus": "openSource",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
-      "supportedDevices": [],
+      "supportedDevices": [
+        "Exact device models not enumerated in README."
+      ],
       "dreamStates": [],
       "rootEnvironment": "unverified",
-      "supportedFunctionality": [],
+      "supportedFunctionality": [
+        "iOS customization toolbox. iOS 26 documentation explicitly excludes MobileGestalt tweaks. Not integrated into Lucid."
+      ],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "Customization toolbox, not a full jailbreak. README explicitly says Gestalt tweaks are unavailable on iOS 26; not integrated into Lucid."
       ],
       "verificationDate": "2026-12-01",
-      "sourceURL": "https://github.com/jailbreakdotparty/Erosion"
+      "sourceURL": "https://github.com/jailbreakdotparty/Erosion/blob/main/README.md",
+      "documentedCompatibility": [
+        "README lists iOS/iPadOS 26.0–26.6.2 with limited functionality, iOS/iPadOS 27.0–27.2.1, and 27.3 beta 1. README says worse_query was patched in 27.3 beta 2."
+      ],
+      "requiredHostEnvironment": "Standalone iOS/iPadOS app, signed for the target device and configured for upstream requirements.",
+      "requiredDependencies": [
+        "Upstream worse_query sandbox escape and Erosion application."
+      ],
+      "documentedInterfaces": [
+        "Standalone Xcode application; no public embedding SDK documented."
+      ],
+      "integrationAvailability": "standaloneApp",
+      "verificationMethods": [
+        "Upstream README release list and in-app feature availability."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "standaloneApp",
+      "upstreamRelationship": "Upstream project"
     },
     {
       "id": "erosionmat",
@@ -703,19 +1208,41 @@
       "releaseURL": "https://github.com/Blitszy/ErosionMat/releases",
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
-      "supportedDevices": [],
+      "supportedDevices": [
+        "Exact device models not enumerated in README."
+      ],
       "dreamStates": [],
       "rootEnvironment": "unverified",
-      "supportedFunctionality": [],
+      "supportedFunctionality": [
+        "iOS customization toolbox using bad_query. iOS 26 documentation explicitly excludes some Gestalt tweaks. Not integrated into Lucid."
+      ],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "Customization toolbox, not a full jailbreak. README says some Gestalt tweaks do not work on iOS 26; no license file was present in the repository root listing."
       ],
       "verificationDate": "2026-12-01",
-      "sourceURL": "https://github.com/Blitszy/ErosionMat"
+      "sourceURL": "https://github.com/Blitszy/ErosionMat/blob/main/README.md",
+      "documentedCompatibility": [
+        "README lists iOS 26.0–26.6.2 and iOS 27.0 developer beta 1–4."
+      ],
+      "requiredHostEnvironment": "Standalone iOS/iPadOS app, signed for the target device and configured for upstream requirements.",
+      "requiredDependencies": [
+        "Upstream bad_query sandbox escape and ErosionMat application."
+      ],
+      "documentedInterfaces": [
+        "Standalone Xcode application; repository is a fork of jailbreakdotparty/Erosion; no public embedding SDK documented."
+      ],
+      "integrationAvailability": "standaloneApp",
+      "verificationMethods": [
+        "Upstream README version list and in-app feature availability."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "standaloneApp",
+      "upstreamRelationship": "Fork of jailbreakdotparty/Erosion, per GitHub repository metadata"
     },
     {
       "id": "mond",
@@ -726,19 +1253,41 @@
       "releaseURL": "https://github.com/rooootdev/mond/releases",
       "license": "AGPL-3.0",
       "openSourceStatus": "openSource",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
-      "supportedDevices": [],
+      "supportedDevices": [
+        "Exact device models not enumerated in README."
+      ],
       "dreamStates": [],
       "rootEnvironment": "unverified",
-      "supportedFunctionality": [],
+      "supportedFunctionality": [
+        "Upstream README lists Pocket Poster, MobileGestalt Editor, and HouseArrest File Browser. Lucid exposes none of these writes/features."
+      ],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "Repository documentation contradicts itself on compatibility. Changes may disappear after reboot; some features may cause boot loops. Lucid does not write MobileGestalt."
       ],
       "verificationDate": "2026-12-01",
-      "sourceURL": "https://github.com/rooootdev/mond"
+      "sourceURL": "https://github.com/rooootdev/mond/blob/main/README.md",
+      "documentedCompatibility": [
+        "README is contradictory: the header advertises iOS 26.0–26.7.2 / 27.2, while its version-support table says iOS <=26 is unsupported and only iOS 27.0 developer beta 1–4/public beta 1–2 are supported; later beta builds are unsupported. Compatibility is therefore unverified."
+      ],
+      "requiredHostEnvironment": "Standalone iOS app; README references sandbox-escape dependencies. No general Lucid embedding interface documented.",
+      "requiredDependencies": [
+        "Upstream application dependencies and its documented sandbox escape integration."
+      ],
+      "documentedInterfaces": [
+        "Standalone Xcode project. README lists Pocket Poster, MobileGestalt Editor, and HouseArrest File Browser; no public external API documented."
+      ],
+      "integrationAvailability": "standaloneApp",
+      "verificationMethods": [
+        "The README lists feature names but contradictory supported-version statements; no successful device operation is claimed by Lucid."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "standaloneApp",
+      "upstreamRelationship": "Upstream project"
     },
     {
       "id": "mond-compat",
@@ -749,19 +1298,41 @@
       "releaseURL": "https://github.com/soum91/mond-compat/releases",
       "license": "AGPL-3.0",
       "openSourceStatus": "openSource",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
-      "supportedDevices": [],
+      "supportedDevices": [
+        "Exact device models/builds are not all verified by upstream README."
+      ],
       "dreamStates": [],
       "rootEnvironment": "unverified",
-      "supportedFunctionality": [],
+      "supportedFunctionality": [
+        "Compatibility fork lists MobileGestalt Editor, Pocket Poster, and HouseArrest File Browser; README distinguishes read-only checks from modifications. Lucid performs neither."
+      ],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "Compatibility port, not a jailbreak. Its README documents experimental, untested paths and boot-loop risk; no MobileGestalt changes or restart are performed by Lucid."
       ],
       "verificationDate": "2026-12-01",
-      "sourceURL": "https://github.com/soum91/mond-compat"
+      "sourceURL": "https://github.com/soum91/mond-compat/blob/main/README.md",
+      "documentedCompatibility": [
+        "Compatibility fork README describes iOS 26.0–26.7.2 and iOS 27.0–27.2 as upstream exploit range, while exact devices/builds are not all verified. It focuses on iOS 27.0.1 diagnostics."
+      ],
+      "requiredHostEnvironment": "Standalone signed iOS app with an App Group registered and authorized in both entitlements and provisioning profile.",
+      "requiredDependencies": [
+        "Fork-specific App Group configuration and upstream worse_query; must be independently installed and provisioned."
+      ],
+      "documentedInterfaces": [
+        "Compatibility fork of mond, not upstream mond. Its README documents app-local diagnostics and feature-specific operations; no supported Lucid SDK/API. Lucid does not invoke it."
+      ],
+      "integrationAvailability": "standaloneApp",
+      "verificationMethods": [
+        "Upstream README warns that a version check does not prove sandbox access; this catalog does not claim write success."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "standaloneApp",
+      "upstreamRelationship": "Compatibility fork of rooootdev/mond, per upstream README"
     },
     {
       "id": "trollstore",
@@ -772,7 +1343,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -781,10 +1352,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     },
     {
       "id": "checkm8",
@@ -795,7 +1381,7 @@
       "releaseURL": null,
       "license": "Unverified",
       "openSourceStatus": "unverified",
-      "maintenanceStatus": "unverified",
+      "maintenanceStatus": "notAssessed",
       "compatibilityStatus": "unverified",
       "firmwareCompatibility": [],
       "chipFamilies": [],
@@ -804,10 +1390,25 @@
       "rootEnvironment": "unverified",
       "supportedFunctionality": [],
       "limitations": [
-        "No version-specific compatibility claim is present in the local verified dataset."
+        "No version-specific compatibility claim is present in the local verified dataset.",
+        "No upstream interface or exact compatibility matrix has been verified for Lucid integration."
       ],
       "verificationDate": "Not verified",
-      "sourceURL": null
+      "sourceURL": null,
+      "documentedCompatibility": [],
+      "requiredHostEnvironment": "Not verified from an official upstream document.",
+      "requiredDependencies": [],
+      "documentedInterfaces": [
+        "No supported integration interface has been verified."
+      ],
+      "integrationAvailability": "unavailable",
+      "verificationMethods": [
+        "No official verification interface has been verified."
+      ],
+      "restartAvailability": "notAvailableInLucid",
+      "documentedRebootInterface": "Not verified",
+      "operationAvailability": "unavailable",
+      "upstreamRelationship": "unverified"
     }
   ],
   "firmwares": [
