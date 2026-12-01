@@ -24,17 +24,6 @@ private enum CompatibilityStatus: String, Codable {
         }
     }
 
-    private var operationUnavailableReason: String {
-        switch selectedDreamState {
-        case .lucidDream:
-            "Lucid has no supported jailbreak executor. Host-based tools require a separate Mac/Linux computer and USB/DFU access; standalone iOS jailbreak apps have no documented Lucid automation API."
-        case .halfAsleep:
-            "Lucid has no verified semi-jailbreak or customization adapter. The listed projects must be used through their own supported app and documentation."
-        case .daydream:
-            "Daydream is unavailable: Lucid has no authorized MobileGestalt write interface. A sandbox escape does not prove write access, supported features, or successful verification."
-        }
-    }
-
     var tint: Color {
         switch self {
         case .supported: .green
@@ -322,6 +311,17 @@ struct CompatibilityExplorerView: View {
 
     private var selectedResearchProject: ResearchProject? {
         catalog?.projects.first { $0.id == selectedProjectID }
+    }
+
+    private var operationUnavailableReason: String {
+        switch selectedDreamState {
+        case .lucidDream:
+            "Lucid has no supported jailbreak executor. Host-based tools require a separate Mac/Linux computer and USB/DFU access; standalone iOS jailbreak apps have no documented Lucid automation API."
+        case .halfAsleep:
+            "Lucid has no verified semi-jailbreak or customization adapter. The listed projects must be used through their own supported app and documentation."
+        case .daydream:
+            "Daydream is unavailable: Lucid has no authorized MobileGestalt write interface. A sandbox escape does not prove write access, supported features, or successful verification."
+        }
     }
 
     private var compatibilityStatus: CompatibilityStatus {
